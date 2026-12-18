@@ -10,6 +10,6 @@ GitHub Pages-ready release of **MOMO ARCADE** preserving the dark-and-orange UI,
 4. Your site will publish at `https://<your-username>.github.io/momo-arcade/`.
 
 ## Owner Portal & Storage Notes
-- Default demo Owner PIN is `MOMO2026` (verified client-side via SHA-256 for static GitHub Pages use).
+- Default demo Owner PIN is _______ (verified client-side via SHA-256 for static GitHub Pages use).
 - Catalog edits, `.html` game uploads, favorites, ratings, and contact messages persist in browser `localStorage`.
 - Optional: set `window.MOMO_API_BASE = 'https://your-backend.example.com'` before loading the app if you also run `server.js` externally.
