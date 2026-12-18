@@ -1407,7 +1407,6 @@
 
       const authModal = document.getElementById('authModal');
       const authForm = document.getElementById('authForm');
-      
 
       const uploadModal = document.getElementById('uploadModal');
       const uploadModalTitle = document.getElementById('uploadModalTitle');
@@ -1578,20 +1577,18 @@
         renderGames();
       }
 
-            btnOwnerAuth.addEventListener('click', () => {
+      btnOwnerAuth.addEventListener('click', () => {
         const ownerPasswordInput = document.getElementById('ownerPasswordInput');
         if (ownerPasswordInput) ownerPasswordInput.value = '';
         authModal.classList.add('open');
         setTimeout(() => ownerPasswordInput?.focus(), 60);
       });
 
-
       document.getElementById('closeAuth').addEventListener('click', () => authModal.classList.remove('open'));
-              const ownerPasswordInput = document.getElementById('ownerPasswordInput');
-        if ((ownerPasswordInput?.value || '').trim() === OWNER_PIN) {
-          
+      authForm.addEventListener('submit', e => {
         e.preventDefault();
-        if (ownerPinInput.value.trim() === OWNER_PIN) {
+        const pinEl = document.getElementById('ownerPasswordInput');
+        if ((pinEl?.value || '').trim() === OWNER_PIN) {
           isOwner = true;
           authModal.classList.remove('open');
           updateOwnerUI();
